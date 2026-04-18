@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Emoji 分类页 | Emoji Atlas</title>
+  <meta name="description" content="按笑脸、人物、食物、活动、符号、旗帜等分类浏览 emoji，支持搜索、排序与一键复制。">
+  <meta name="keywords" content="emoji分类,emoji大全,emoji检索,emoji copy">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://emoji-atlas.example/categories.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Emoji 分类页 | Emoji Atlas">
+  <meta property="og:description" content="全球 emoji 分类浏览，移动端和桌面端都好用。">
+  <meta property="og:url" content="https://emoji-atlas.example/categories.html">
+  <meta property="og:site_name" content="Emoji Atlas">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#060d1a">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Emoji 分类页",
+    "url": "https://emoji-atlas.example/categories.html",
+    "description": "按类别浏览 emoji 的页面",
+    "inLanguage": "zh-CN"
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container inner">
+      <a class="brand" href="index.html" aria-label="Emoji Atlas 首页">
+        <span class="brand-badge">🛰️</span>
+        <span>Emoji Atlas</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a class="nav-link" data-nav="home" href="index.html">首页</a>
+        <a class="nav-link" data-nav="categories" href="categories.html">分类</a>
+        <a class="nav-link" data-nav="trending" href="trending.html">Trending</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:1.15rem;">
+    <section class="glass-card">
+      <h1 id="category-title" class="page-title">分类浏览</h1>
+      <p id="category-desc" class="lead" style="margin-top:0.6rem;">浏览完整 emoji 分类目录。</p>
+
+      <div class="controls">
+        <div class="search-row">
+          <input id="category-search" class="search-input" placeholder="输入关键词（例如 heart / rocket / 1F602）" aria-label="搜索分类 emoji">
+          <select id="category-sort" class="select-input" aria-label="排序方式" style="max-width:220px;">
+            <option value="popular">按流行度</option>
+            <option value="copy">按复制次数</option>
+            <option value="unicode">按 Unicode 编码</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section class="section layout-with-sidebar">
+      <aside class="sidebar glass-card">
+        <h2 class="section-title" style="margin-bottom:0.2rem;">分类导航</h2>
+        <p class="section-subtitle">点击分类立即筛选。</p>
+        <div id="category-list" class="category-list" aria-label="Emoji 分类列表"></div>
+      </aside>
+
+      <section class="glass-card">
+        <div class="section-header">
+          <h2 class="section-title">结果列表</h2>
+          <a class="btn ghost" href="trending.html">看 Trending</a>
+        </div>
+
+        <p id="category-result-hint" class="section-subtitle" style="margin-bottom:0.7rem;"></p>
+        <div id="category-grid" class="emoji-grid" aria-live="polite"></div>
+        <div style="margin-top:0.85rem; display:flex; justify-content:center;">
+          <button id="category-load-more" class="btn" hidden>继续加载</button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container inner">
+      <span>© <span data-year></span> Emoji Atlas</span>
+      <span>分类页支持 URL 参数直达，例如 `?category=food`。</span>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="assets/js/categories.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Emoji 详情 | Emoji Atlas</title>
+  <meta name="description" content="查看单个 emoji 的分类、编码与复制能力。">
+  <meta name="keywords" content="emoji详情,emoji编码,emoji复制">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://emoji-atlas.example/emoji.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Emoji 详情 | Emoji Atlas">
+  <meta property="og:description" content="单个 emoji 的编码、分类和复制入口。">
+  <meta property="og:url" content="https://emoji-atlas.example/emoji.html">
+  <meta property="og:site_name" content="Emoji Atlas">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#060d1a">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Emoji 详情页",
+    "url": "https://emoji-atlas.example/emoji.html",
+    "description": "查看具体 emoji 信息并复制",
+    "inLanguage": "zh-CN"
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container inner">
+      <a class="brand" href="index.html" aria-label="Emoji Atlas 首页">
+        <span class="brand-badge">🛰️</span>
+        <span>Emoji Atlas</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a class="nav-link" data-nav="home" href="index.html">首页</a>
+        <a class="nav-link" data-nav="categories" href="categories.html">分类</a>
+        <a class="nav-link" data-nav="trending" href="trending.html">Trending</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:1.15rem;">
+    <section class="glass-card detail-hero">
+      <a id="detail-back" class="chip" href="categories.html" style="display:inline-flex; margin-bottom:0.8rem;">返回分类</a>
+
+      <div class="detail-main">
+        <span id="detail-emoji" class="big-emoji">🙂</span>
+        <h1 id="detail-name" class="page-title" style="font-size:1.5rem;">Emoji 详情</h1>
+        <div class="meta-row">
+          <span id="detail-category" class="badge">-</span>
+          <span id="detail-code" class="mono">-</span>
+        </div>
+        <p id="detail-hint" class="lead" style="margin-top:0.2rem; max-width:56ch;">正在加载 Emoji 详情...</p>
+        <button id="detail-copy" class="btn" type="button">复制这个 Emoji</button>
+      </div>
+    </section>
+
+    <section class="section glass-card">
+      <div class="section-header">
+        <h2 id="detail-related-title" class="section-title">同类推荐</h2>
+        <a class="btn ghost" href="trending.html">看热门趋势</a>
+      </div>
+      <div id="detail-related-grid" class="emoji-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container inner">
+      <span>© <span data-year></span> Emoji Atlas</span>
+      <span>详情页适合 SEO 长尾词承接与站内分发。</span>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="assets/js/detail.js"></script>
+</body>
+</html>

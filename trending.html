@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Emoji Trending 榜单 | Emoji Atlas</title>
+  <meta name="description" content="查看 24 小时、7 天、30 天和历史维度的 Emoji Trending 榜单，点击即可复制。">
+  <meta name="keywords" content="emoji trending,emoji 热门,emoji 排行,emoji copy">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://emoji-atlas.example/trending.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Emoji Trending 榜单 | Emoji Atlas">
+  <meta property="og:description" content="基于基础流行度和真实复制行为计算的 emoji 热门榜。">
+  <meta property="og:url" content="https://emoji-atlas.example/trending.html">
+  <meta property="og:site_name" content="Emoji Atlas">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#060d1a">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Emoji Trending",
+    "url": "https://emoji-atlas.example/trending.html",
+    "description": "Emoji 热度趋势榜",
+    "inLanguage": "zh-CN"
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container inner">
+      <a class="brand" href="index.html" aria-label="Emoji Atlas 首页">
+        <span class="brand-badge">🛰️</span>
+        <span>Emoji Atlas</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a class="nav-link" data-nav="home" href="index.html">首页</a>
+        <a class="nav-link" data-nav="categories" href="categories.html">分类</a>
+        <a class="nav-link" data-nav="trending" href="trending.html">Trending</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:1.15rem;">
+    <section class="glass-card">
+      <h1 class="page-title">Trending Emoji 实时榜单</h1>
+      <p class="lead" style="margin-top:0.6rem;">
+        榜单分值 = 基础流行度 + 复制行为热度。你复制任意 emoji 后，会即时影响榜单结果。
+      </p>
+      <div id="trending-scope" class="chips" style="margin-top:0.95rem;">
+        <button type="button" class="chip" data-scope="24h">24h</button>
+        <button type="button" class="chip active" data-scope="7d">7d</button>
+        <button type="button" class="chip" data-scope="30d">30d</button>
+        <button type="button" class="chip" data-scope="all">全部</button>
+      </div>
+      <p id="trending-hint" class="section-subtitle" style="margin-top:0.7rem;"></p>
+    </section>
+
+    <section class="section layout-with-sidebar">
+      <aside class="sidebar glass-card">
+        <h2 class="section-title">榜单说明</h2>
+        <p class="section-subtitle">
+          1. 点击榜单中的复制按钮会写入本地热度。
+          2. 支持多时间窗口切换。
+          3. 更适合运营和内容团队追踪表达趋势。
+        </p>
+        <div class="chips" style="margin-top:0.8rem;">
+          <a class="chip" href="categories.html">去分类页筛选</a>
+          <a class="chip" href="index.html">返回首页</a>
+        </div>
+      </aside>
+
+      <section class="glass-card">
+        <div class="section-header">
+          <h2 class="section-title">Top 30</h2>
+          <span class="score-pill">实时刷新</span>
+        </div>
+        <ol id="trending-list" class="trending-list"></ol>
+
+        <div class="section-header" style="margin-top:1rem;">
+          <h2 class="section-title">热门网格</h2>
+          <span class="section-subtitle">点击任意 emoji 复制</span>
+        </div>
+        <div id="trending-grid" class="emoji-grid"></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container inner">
+      <span>© <span data-year></span> Emoji Atlas</span>
+      <span>Trending 页面针对内容选题和社媒运营优化。</span>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="assets/js/trending.js"></script>
+</body>
+</html>

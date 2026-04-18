@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Emoji Atlas | 全球 Emoji 目录与趋势追踪</title>
+  <meta name="description" content="Emoji Atlas 收录全球常用 emoji，支持分类浏览、趋势追踪、一键复制和移动端友好体验。">
+  <meta name="keywords" content="emoji,emoji大全,emoji分类,emoji trending,复制emoji,unicode emoji">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://emoji-atlas.example/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Emoji Atlas | 全球 Emoji 目录与趋势追踪">
+  <meta property="og:description" content="分类浏览全球 emoji，查看 trending，点击即可复制。">
+  <meta property="og:url" content="https://emoji-atlas.example/">
+  <meta property="og:site_name" content="Emoji Atlas">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#060d1a">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Emoji Atlas",
+    "url": "https://emoji-atlas.example/",
+    "description": "全球 emoji 目录，支持分类与趋势浏览。",
+    "inLanguage": "zh-CN"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Emoji Atlas 首页",
+    "url": "https://emoji-atlas.example/",
+    "about": "Unicode Emoji",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Emoji Atlas",
+      "url": "https://emoji-atlas.example/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container inner">
+      <a class="brand" href="index.html" aria-label="Emoji Atlas 首页">
+        <span class="brand-badge">🛰️</span>
+        <span>Emoji Atlas</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a class="nav-link" data-nav="home" href="index.html">首页</a>
+        <a class="nav-link" data-nav="categories" href="categories.html">分类</a>
+        <a class="nav-link" data-nav="trending" href="trending.html">Trending</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <article class="hero-card">
+        <h1>全球 Emoji 数据目录，面向内容与产品团队</h1>
+        <p class="lead">
+          覆盖全球站点常用 emoji，包含分类浏览、趋势发现和一键复制。
+          适用于社媒运营、内容写作、产品设计、开发文档与增长实验。
+        </p>
+        <div class="kpi-list">
+          <div class="kpi"><strong id="stat-total">0</strong><span>总 Emoji 数量</span></div>
+          <div class="kpi"><strong id="stat-categories">0</strong><span>核心分类</span></div>
+          <div class="kpi"><strong id="stat-updated">-</strong><span>数据更新时间</span></div>
+        </div>
+      </article>
+
+      <aside class="quick-links">
+        <article class="glass-card">
+          <h2>为什么这个站更适合 SEO</h2>
+          <p>
+            多页面结构 + 语义化标题 + 分类入口 + 趋势页面，让搜索引擎更容易索引并理解内容主题。
+          </p>
+        </article>
+        <article class="glass-card">
+          <h2>快速入口</h2>
+          <p>按分类找 Emoji：人物、食物、活动、科技符号、旗帜等。</p>
+          <div class="chips" style="margin-top:0.7rem;">
+            <a class="chip" href="categories.html?category=smileys">笑脸情绪</a>
+            <a class="chip" href="categories.html?category=people">人物手势</a>
+            <a class="chip" href="categories.html?category=symbols">符号图标</a>
+            <a class="chip" href="trending.html">查看 Trending</a>
+          </div>
+        </article>
+      </aside>
+    </section>
+
+    <section class="section glass-card">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">快速查找 Emoji</h2>
+          <p id="catalog-count" class="section-subtitle">加载中...</p>
+        </div>
+        <a class="btn ghost" href="categories.html">打开完整分类页</a>
+      </div>
+
+      <div class="controls">
+        <div class="search-row">
+          <input id="home-search" class="search-input" placeholder="搜索 emoji、名称、编码（例如 fire / 1F680）" aria-label="搜索 emoji">
+        </div>
+        <div id="home-categories" class="chips" aria-label="分类筛选"></div>
+      </div>
+
+      <p id="home-result-hint" class="section-subtitle" style="margin-bottom:0.7rem;"></p>
+      <div id="home-grid" class="emoji-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="section glass-card">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">实时 Trending 预览</h2>
+          <p class="section-subtitle">热度由基础流行度 + 用户复制行为共同计算。</p>
+        </div>
+        <a class="btn" href="trending.html">打开完整 Trending 页</a>
+      </div>
+      <ol id="home-trending-list" class="trending-list"></ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container inner">
+      <span>© <span data-year></span> Emoji Atlas</span>
+      <span>点击任意 Emoji 即可复制，支持移动端与桌面端。</span>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="assets/js/home.js"></script>
+</body>
+</html>
