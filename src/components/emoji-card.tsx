@@ -2,9 +2,9 @@
 
 import Link from "next/link";
 
-import { CopyEmojiTrigger } from "@/components/copy-emoji-trigger";
-import { type EmojiItem } from "@/lib/emoji-data";
-import { getCategoryLabel, getDictionary, type Locale } from "@/lib/i18n";
+import { CopyEmojiTrigger } from "@/src/components/copy-emoji-trigger";
+import { type EmojiItem } from "@/src/lib/emoji-data";
+import { getCategoryLabel, getDictionary, type Locale } from "@/src/lib/i18n";
 
 type EmojiCardProps = {
   emoji: EmojiItem;

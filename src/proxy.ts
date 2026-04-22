@@ -5,7 +5,7 @@ import {
   getPreferredLocale,
   isLocale,
   localeCookieName,
-} from "@/lib/i18n";
+} from "@/src/lib/i18n";
 
 const PUBLIC_FILE = /\.(.*)$/;
 

@@ -4,7 +4,7 @@ import {
   emojiGroupSlugs,
   emojiGroups,
   type EmojiGroupName,
-} from "@/lib/i18n";
+} from "@/src/lib/i18n";
 
 type RawEmoji = {
   name: string;

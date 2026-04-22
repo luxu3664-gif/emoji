@@ -1,8 +1,8 @@
 import type { MetadataRoute } from "next";
 
-import { allEmojis, categories } from "@/lib/emoji-data";
-import { locales } from "@/lib/i18n";
-import { absoluteUrl } from "@/lib/seo";
+import { allEmojis, categories } from "@/src/lib/emoji-data";
+import { locales } from "@/src/lib/i18n";
+import { absoluteUrl } from "@/src/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

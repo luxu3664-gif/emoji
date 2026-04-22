@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
-import { EmojiGrid } from "@/components/emoji-grid";
-import { allEmojis } from "@/lib/emoji-data";
-import { getDictionary, isLocale, type Locale } from "@/lib/i18n";
-import { createPageMetadata } from "@/lib/seo";
+import { EmojiGrid } from "@/src/components/emoji-grid";
+import { allEmojis } from "@/src/lib/emoji-data";
+import { getDictionary, isLocale, type Locale } from "@/src/lib/i18n";
+import { createPageMetadata } from "@/src/lib/seo";
 
 type SearchPageProps = {
   params: Promise<{ locale: string }>;

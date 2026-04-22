@@ -1,9 +1,9 @@
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 
-import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
-import { getTextDirection, isLocale, type Locale } from "@/lib/i18n";
+import { SiteFooter } from "@/src/components/site-footer";
+import { SiteHeader } from "@/src/components/site-header";
+import { getTextDirection, isLocale, type Locale } from "@/src/lib/i18n";
 
 type LocaleLayoutProps = {
   children: ReactNode;

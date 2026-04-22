@@ -2,16 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-import { CopyEmojiTrigger } from "@/components/copy-emoji-trigger";
-import { EmojiCard } from "@/components/emoji-card";
-import { getEmojiBySlug, getRelatedEmojis } from "@/lib/emoji-data";
+import { CopyEmojiTrigger } from "@/src/components/copy-emoji-trigger";
+import { EmojiCard } from "@/src/components/emoji-card";
+import { getEmojiBySlug, getRelatedEmojis } from "@/src/lib/emoji-data";
 import {
   getCategoryLabel,
   getDictionary,
   isLocale,
   type Locale,
-} from "@/lib/i18n";
-import { createPageMetadata } from "@/lib/seo";
+} from "@/src/lib/i18n";
+import { createPageMetadata } from "@/src/lib/seo";
 
 type EmojiDetailPageProps = {
   params: Promise<{ locale: string; slug: string }>;

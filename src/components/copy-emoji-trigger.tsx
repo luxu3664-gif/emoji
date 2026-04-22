@@ -3,7 +3,7 @@
 import { type ReactNode, useState } from "react";
 import { toast } from "sonner";
 
-import { cn } from "@/lib/utils";
+import { cn } from "@/src/lib/utils";
 
 type CopyEmojiTriggerProps = {
   emoji: string;

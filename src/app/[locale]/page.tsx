@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-import { EmojiGrid } from "@/components/emoji-grid";
-import { allEmojis, categories, totalEmojiCount } from "@/lib/emoji-data";
-import { createPageMetadata } from "@/lib/seo";
-import { getDictionary, isLocale, locales, type Locale } from "@/lib/i18n";
+import { EmojiGrid } from "@/src/components/emoji-grid";
+import { allEmojis, categories, totalEmojiCount } from "@/src/lib/emoji-data";
+import { createPageMetadata } from "@/src/lib/seo";
+import { getDictionary, isLocale, locales, type Locale } from "@/src/lib/i18n";
 
 type LocalePageProps = {
   params: Promise<{ locale: string }>;

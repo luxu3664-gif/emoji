@@ -4,7 +4,7 @@ import { Search } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 
-import { type Locale } from "@/lib/i18n";
+import { type Locale } from "@/src/lib/i18n";
 
 type HeaderSearchProps = {
   locale: Locale;

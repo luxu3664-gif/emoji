@@ -2,15 +2,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-import { EmojiGrid } from "@/components/emoji-grid";
-import { getCategoryBySlug, getEmojisByCategory } from "@/lib/emoji-data";
+import { EmojiGrid } from "@/src/components/emoji-grid";
+import { getCategoryBySlug, getEmojisByCategory } from "@/src/lib/emoji-data";
 import {
   getCategoryLabel,
   getDictionary,
   isLocale,
   type Locale,
-} from "@/lib/i18n";
-import { createPageMetadata } from "@/lib/seo";
+} from "@/src/lib/i18n";
+import { createPageMetadata } from "@/src/lib/seo";
 
 type CategoryDetailPageProps = {
   params: Promise<{ locale: string; category: string }>;

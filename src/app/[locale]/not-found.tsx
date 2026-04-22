@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { defaultLocale } from "@/lib/i18n";
+import { defaultLocale } from "@/src/lib/i18n";
 
 export default function NotFoundPage() {
   return (

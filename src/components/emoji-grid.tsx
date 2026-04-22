@@ -3,9 +3,9 @@
 import { Search } from "lucide-react";
 import { useMemo, useState } from "react";
 
-import { EmojiCard } from "@/components/emoji-card";
-import { type EmojiItem } from "@/lib/emoji-data";
-import { getDictionary, type Locale } from "@/lib/i18n";
+import { EmojiCard } from "@/src/components/emoji-card";
+import { type EmojiItem } from "@/src/lib/emoji-data";
+import { getDictionary, type Locale } from "@/src/lib/i18n";
 
 type EmojiGridProps = {
   locale: Locale;

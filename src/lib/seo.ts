@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { defaultLocale, locales, type Locale } from "@/lib/i18n";
+import { defaultLocale, locales, type Locale } from "@/src/lib/i18n";
 
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://emoji-atlas.vercel.app").replace(
   /\/$/,

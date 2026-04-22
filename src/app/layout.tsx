@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Manrope, Space_Grotesk } from "next/font/google";
 
-import { ToastProvider } from "@/components/providers/toast-provider";
-import { SITE_NAME, SITE_URL } from "@/lib/seo";
+import { ToastProvider } from "@/src/components/providers/toast-provider";
+import { SITE_NAME, SITE_URL } from "@/src/lib/seo";
 
 import "./globals.css";
 

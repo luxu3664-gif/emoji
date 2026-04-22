@@ -1,8 +1,8 @@
 import Link from "next/link";
 
-import { HeaderSearch } from "@/components/header-search";
-import { LocaleSwitcher } from "@/components/locale-switcher";
-import { getDictionary, type Locale } from "@/lib/i18n";
+import { HeaderSearch } from "@/src/components/header-search";
+import { LocaleSwitcher } from "@/src/components/locale-switcher";
+import { getDictionary, type Locale } from "@/src/lib/i18n";
 
 type SiteHeaderProps = {
   locale: Locale;

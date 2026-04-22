@@ -7,8 +7,8 @@ import {
   localeNativeNames,
   locales,
   type Locale,
-} from "@/lib/i18n";
-import { cn } from "@/lib/utils";
+} from "@/src/lib/i18n";
+import { cn } from "@/src/lib/utils";
 
 type LocaleSwitcherProps = {
   locale: Locale;
