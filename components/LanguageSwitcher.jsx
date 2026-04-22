@@ -11,7 +11,7 @@ export default function LanguageSwitcher() {
     <label className="language-switcher">
       <span className="language-label">{t("lang.label")}</span>
       <select
-        className="select-input language-select"
+        className="language-select"
         aria-label={t("lang.aria")}
         value={locale}
         onChange={(event) => setLocale(event.target.value)}
