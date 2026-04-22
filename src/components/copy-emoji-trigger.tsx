@@ -58,6 +58,7 @@ export function CopyEmojiTrigger({
 
     setIsCopying(true);
     try {
+      console.log(1)
       const copied = await copyWithFallback(emoji);
       if (copied) {
         toast.success("copied", { description: emoji });
